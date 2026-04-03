@@ -113,6 +113,7 @@ public class StreamTest04 {
 	    (Collectors.groupingBy(Person::getAge));
 	    System.out.println(result2);
 	    
+	    
 	} //
 
 } //
